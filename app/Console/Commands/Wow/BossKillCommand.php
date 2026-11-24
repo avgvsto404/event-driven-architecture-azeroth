@@ -17,7 +17,7 @@ use Illuminate\Support\Str;
 class BossKillCommand extends Command
 {
     protected $signature = 'wow:boss-kill
-        {character=Nikolayevsk : nome do personagem}
+        {character=AVGVSTO : nome do personagem}
         {boss=Lich King : nome do boss derrotado}';
 
     protected $description = 'Dispara o evento BossKilled (Publish-Subscribe ao vivo)';

@@ -11,7 +11,7 @@ no final mapeia isso.
 
 ## O cenário
 
-`Nikolayevsk` (ou qualquer personagem) derrota um boss. Isso dispara o
+`AVGVSTO` (ou qualquer personagem) derrota um boss. Isso dispara o
 evento `BossKilled`, que é só um **fato** ("o boss morreu") — ele não sabe
 nem se importa com quem vai reagir. Quatro consumidores reagem a esse
 mesmo fato, de formas diferentes:
@@ -55,7 +55,7 @@ php artisan queue:work
 No terminal principal:
 
 ```bash
-php artisan wow:boss-kill Nikolayevsk "Lich King"
+php artisan wow:boss-kill AVGVSTO "Lich King"
 ```
 
 No `pail` (terminal 2) você verá, **na hora**:
@@ -93,7 +93,7 @@ vezes?"** rodando de verdade.
 ### 4. Bônus: Event Sourcing
 
 ```bash
-php artisan wow:character-sheet Nikolayevsk
+php artisan wow:character-sheet AVGVSTO
 ```
 
 Mostra a ficha "oficial" (colunas `xp`/`gold` da tabela `characters`) lado

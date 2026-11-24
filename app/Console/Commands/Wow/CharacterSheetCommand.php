@@ -13,7 +13,7 @@ use Illuminate\Console\Command;
  */
 class CharacterSheetCommand extends Command
 {
-    protected $signature = 'wow:character-sheet {character=Nikolayevsk}';
+    protected $signature = 'wow:character-sheet {character=AVGVSTO}';
 
     protected $description = 'Reconstrói a ficha do personagem a partir do Combat Log (Event Sourcing)';
 
